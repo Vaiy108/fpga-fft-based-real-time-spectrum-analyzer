@@ -1,7 +1,4 @@
 %% Stage 2: Floating-Point Spectrum Analyzer Initialization
-clear;
-clc;
-close all;
 
 %% Design parameters
 fs = 48000;                 % Sampling frequency [Hz]

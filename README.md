@@ -141,4 +141,4 @@ fpga-fft-based-real-time-spectrum-analyzer/
 - Perform floating-point vs fixed-point error analysis
 - Implement the complete signal-processing chain in VHDL
 - Verify RTL using MATLAB-generated test vectors
-- Deploy and validate the design on an Arty S7 FPGA
+- Hardware Validation: Deploy and validate the design on an Arty S7 FPGA

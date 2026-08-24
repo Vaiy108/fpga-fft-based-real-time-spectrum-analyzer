@@ -57,3 +57,13 @@ The floating-point model detected the dominant component at 937.5 Hz,
 corresponding to FFT bin 20.
 
 ![Floating-point spectrum](../results/stage2_floating_point_spectrum.png)
+
+## Improvements After Review
+
+The floating-point model was refined following technical review:
+
+- Added a reproducible `run_stage2.m` workflow.
+- Configured finite sample times for constant blocks.
+- Improved result logging and plotting.
+- Verified automatic generation of the spectrum image.
+- Confirmed reproducible detection of the dominant FFT bin (20) at 937.5 Hz.
