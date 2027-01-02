@@ -26,8 +26,7 @@ The project aims to implement a real-time FFT-based spectrum analyzer and follow
 | Stage 3 – Fixed-Point Golden Model and validation | ✅ Completed |
 | Stage 4 – VHDL Implementation | Next |
 | Stage 5 – RTL simulation and golden-vector verification | Planned |
-| Stage 6 – FPGA Implementation (Arty S7) and performance analysis | Planned  |
-| Stage 7 – On-board runtime validation | Planned  |
+| Stage 6 – FPGA Implementation (Arty S7) and hardware validation | Planned  |
 
 ---
 
